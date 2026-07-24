@@ -1,1 +1,1 @@
-FROM ghcr.io/evolution-api/evolution-api:latest
+FROM ghcr.io/atendai/evolution-api:latest
